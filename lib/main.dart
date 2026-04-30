@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'screens/dashboard_screen.dart';
+import 'package:swe404app/screens/dashboard_screen.dart';
 
 void main() {
   runApp(const ExpenseTrackerApp());
 }
 
 class ExpenseTrackerApp extends StatelessWidget {
-  const ExpenseTrackerApp({Key? key}) : super(key: key);
+  const ExpenseTrackerApp({super.key});
 
   @override
   Widget build(BuildContext context) {
